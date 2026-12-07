@@ -47,36 +47,30 @@ I believe in learning by building: turning ideas into practical projects, experi
 - Microsoft and Azure learning paths
 - Continuous hands-on learning through personal and professional projects
 
-## Selected Projects
+## Featured Projects
 
-A selection of projects across web development, digital products and AI-powered tools.
+My main completed projects are part of my work with **Blend Digital**:
 
-### Web Development & Digital Projects
+### [Blend Digital](https://blenddigital.pro)
 
-| Project | Description | Focus |
-|:--|:--|:--|
-| [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-) | Website and digital presence for a marketing and communication studio. | React · TypeScript |
-| [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) | Institutional website for a music school, with course, event and student-support sections. | JavaScript · HTML · CSS |
-| [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) | Website and presentation materials for the Vila Parque project. | HTML · CSS · JavaScript |
-| [GG Barbearia](https://github.com/viniciusgomesferreirasilva/GG-Barbearia) | Website for a barbershop in Santana de Parnaíba, with service and appointment information. | React · TypeScript |
-| [SL Tour](https://github.com/viniciusgomesferreirasilva/SL-Tour-) | Tourism and travel website project. | Web Development |
+Official website for Blend Digital, presenting the company, its services and digital positioning.
 
-### AI & Personal Projects
+[Visit blenddigital.pro](https://blenddigital.pro)
 
-| Project | Description | Focus |
-|:--|:--|:--|
-| [VG Currículos AI](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) | AI-assisted platform for professional resumes, cover letters and interview practice. | React · TypeScript · Gemini API |
-| [VG Social Advisor](https://github.com/viniciusgomesferreirasilva/VG-advisor) | AI-assisted personal-brand and professional-growth platform. | React · TypeScript · Gemini API |
-| [My Portfolio](https://github.com/viniciusgomesferreirasilva/meu-portfolio) | Personal portfolio website. | HTML |
+### [Gestão Blend Digital](https://gestao.blenddigital.pro)
 
-[**Browse all public repositories →**](https://github.com/viniciusgomesferreirasilva?tab=repositories)
+Management platform developed for Blend Digital to support its internal operations and workflows.
 
-> This is a curated selection. Some repositories are experiments or works in progress; check each project for its current state and documentation.
+[Visit gestao.blenddigital.pro](https://gestao.blenddigital.pro)
+
+> These are my two main completed projects at the moment. Other repositories remain available on my GitHub, but are not presented here as current featured work.
+
+[**Browse all repositories →**](https://github.com/viniciusgomesferreirasilva?tab=repositories)
 
 ## Current Focus
 
 - Improving my Python skills
-- Building and documenting practical projects
+- Maintaining and evolving practical software projects
 - Learning more about Docker and DevOps fundamentals
 - Exploring cloud technologies and software development
 
