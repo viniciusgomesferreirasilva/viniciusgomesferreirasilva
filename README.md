@@ -1,6 +1,8 @@
-<!-- VINÍCIUS GOMES — Dark / Cyber-noir / Y2K profile -->
+<!-- VINÍCIUS GOMES — Monochrome / Dark Y2K profile -->
 
 <div align="center">
+
+<img src="C0286E46-A6B8-4E88-A9B9-6585601C97E0.gif" width="100%" alt="Monochrome animated cherry blossom banner" />
 
 # VINÍCIUS GOMES
 
