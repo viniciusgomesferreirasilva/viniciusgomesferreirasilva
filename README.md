@@ -20,7 +20,7 @@ Brazil 🇧🇷 · Developer at **Blend Digital**
 
 ---
 
-## 01 / ABOUT
+## About
 
 I'm Vinícius, a developer from Brazil interested in software development, automation, infrastructure and technology.
 
@@ -28,7 +28,7 @@ Currently, I work as a **Developer at Blend Digital**, contributing to digital p
 
 I believe in learning by building: turning ideas into practical projects, experimenting with tools and improving with every challenge.
 
-## 02 / TECH STACK
+## Tech Stack
 
 <div align="center">
 
@@ -41,23 +41,25 @@ I believe in learning by building: turning ideas into practical projects, experi
 - **Version control:** Git & GitHub
 - **Currently exploring:** DevOps, cloud computing and software engineering
 
-## 03 / LEARNING
+## Learning
 
 - Technology and IT courses — **Fundação Bradesco**
 - Microsoft and Azure learning paths
 - Continuous hands-on learning through personal and professional projects
 
-## 04 / GITHUB ACTIVITY
+## GitHub Activity
+
+Explore my repositories, follow my projects and see what I am building:
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=viniciusgomesferreirasilva&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b9bb4&text_color=c9d1d9&icon_color=6e91b5)](https://github.com/viniciusgomesferreirasilva)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusgomesferreirasilva&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b9bb4&text_color=c9d1d9)](https://github.com/viniciusgomesferreirasilva)
+[![Repositories](https://img.shields.io/badge/Explore%20my%20repositories-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viniciusgomesferreirasilva?tab=repositories)
 
 </div>
 
-## 05 / CURRENT FOCUS
+GitHub automatically displays my contribution activity and language insights on my profile. I removed the external statistics cards because their image service was not loading reliably.
+
+## Current Focus
 
 - Improving my Python skills
 - Building and documenting practical projects
