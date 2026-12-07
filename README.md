@@ -47,17 +47,31 @@ I believe in learning by building: turning ideas into practical projects, experi
 - Microsoft and Azure learning paths
 - Continuous hands-on learning through personal and professional projects
 
-## GitHub Activity
+## Selected Projects
 
-Explore my repositories, follow my projects and see what I am building:
+A selection of projects across web development, digital products and AI-powered tools.
 
-<div align="center">
+### Web Development & Digital Projects
 
-[![Repositories](https://img.shields.io/badge/Explore%20my%20repositories-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viniciusgomesferreirasilva?tab=repositories)
+| Project | Description | Focus |
+|:--|:--|:--|
+| [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-) | Website and digital presence for a marketing and communication studio. | React · TypeScript |
+| [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) | Institutional website for a music school, with course, event and student-support sections. | JavaScript · HTML · CSS |
+| [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) | Website and presentation materials for the Vila Parque project. | HTML · CSS · JavaScript |
+| [GG Barbearia](https://github.com/viniciusgomesferreirasilva/GG-Barbearia) | Website for a barbershop in Santana de Parnaíba, with service and appointment information. | React · TypeScript |
+| [SL Tour](https://github.com/viniciusgomesferreirasilva/SL-Tour-) | Tourism and travel website project. | Web Development |
 
-</div>
+### AI & Personal Projects
 
-GitHub automatically displays my contribution activity and language insights on my profile. I removed the external statistics cards because their image service was not loading reliably.
+| Project | Description | Focus |
+|:--|:--|:--|
+| [VG Currículos AI](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) | AI-assisted platform for professional resumes, cover letters and interview practice. | React · TypeScript · Gemini API |
+| [VG Social Advisor](https://github.com/viniciusgomesferreirasilva/VG-advisor) | AI-assisted personal-brand and professional-growth platform. | React · TypeScript · Gemini API |
+| [My Portfolio](https://github.com/viniciusgomesferreirasilva/meu-portfolio) | Personal portfolio website. | HTML |
+
+[**Browse all public repositories →**](https://github.com/viniciusgomesferreirasilva?tab=repositories)
+
+> This is a curated selection. Some repositories are experiments or works in progress; check each project for its current state and documentation.
 
 ## Current Focus
 
