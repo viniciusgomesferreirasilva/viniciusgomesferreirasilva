@@ -6,25 +6,24 @@
 
 <br/>
 
-<pre>
-<span style="color:#39ff14">┌──────────────────────────────────────────────────────────────┐
-│  VG://PROFILE_TERMINAL                                        │
-│  STATUS: ONLINE                                               │
-│                                                              │
-│  $ whoami                                                     │
-│  vinicius-gomes                                               │
-│                                                              │
-│  $ hello                                                      │
-│  Hi, I'm Vinícius Gomes.                                      │
-│  Developer at Blend Digital | Brazil                          │
-│                                                              │
-│  $ cat mission.txt                                            │
-│  Building practical digital experiences.                     │
-│  Learning through real projects, collaboration and code.     │
-│                                                              │
-│  $ _                                                          │
-└──────────────────────────────────────────────────────────────┘</span>
-</pre>
+```diff
++ ┌───────────────────────────────────────────────────────────┐
++ │ VG://PROFILE_TERMINAL                         STATUS: ONLINE│
++ │                                                           │
++ │ $ whoami                                                   │
++ │ vinicius-gomes                                             │
++ │                                                           │
++ │ $ hello                                                    │
++ │ Hi, I'm Vinícius Gomes.                                    │
++ │ Developer at Blend Digital | Brazil                        │
++ │                                                           │
++ │ $ cat mission.txt                                          │
++ │ Building practical digital experiences.                   │
++ │ Learning through real projects, collaboration and code.   │
++ │                                                           │
++ │ $ _                                                        │
++ └───────────────────────────────────────────────────────────┘
+```
 
 # VINÍCIUS GOMES
 
