@@ -1,8 +1,30 @@
-<!-- VINÍCIUS GOMES — Monochrome / Dark Y2K profile -->
+<!-- VINÍCIUS GOMES | Dark terminal profile -->
 
 <div align="center">
 
-<img src="C0286E46-A6B8-4E88-A9B9-6585601C97E0.gif" width="100%" alt="Monochrome animated cherry blossom banner" />
+<img src="C0286E46-A6B8-4E88-A9B9-6585601C97E0.gif" width="100%" alt="Monochrome animated banner" />
+
+<br/>
+
+<pre>
+<span style="color:#39ff14">┌──────────────────────────────────────────────────────────────┐
+│  VG://PROFILE_TERMINAL                                        │
+│  STATUS: ONLINE                                               │
+│                                                              │
+│  $ whoami                                                     │
+│  vinicius-gomes                                               │
+│                                                              │
+│  $ hello                                                      │
+│  Hi, I'm Vinícius Gomes.                                      │
+│  Developer at Blend Digital | Brazil                          │
+│                                                              │
+│  $ cat mission.txt                                            │
+│  Building practical digital experiences.                     │
+│  Learning through real projects, collaboration and code.     │
+│                                                              │
+│  $ _                                                          │
+└──────────────────────────────────────────────────────────────┘</span>
+</pre>
 
 # VINÍCIUS GOMES
 
@@ -20,15 +42,15 @@ Brazil 🇧🇷 · Developer at **Blend Digital**
 
 ---
 
-## About
+## About Me
 
-I'm Vinícius, a developer from Brazil interested in software development, automation, infrastructure and technology.
+I'm a technology student and developer at **Blend Digital**, interested in building useful digital products and understanding how software works behind the interface.
 
-Currently, I work as a **Developer at Blend Digital**, contributing to digital projects while continuously developing my technical skills.
+My current experience includes contributing to web projects, working with Python and Docker, and exploring development workflows, infrastructure and cloud technologies.
 
-I believe in learning by building: turning ideas into practical projects, experimenting with tools and improving with every challenge.
+I value clear communication, practical problem-solving and continuous learning. I don't claim to know everything — I focus on learning quickly, documenting what I build and improving through real challenges.
 
-## Tech Stack
+## What I'm Working With
 
 <div align="center">
 
@@ -39,40 +61,35 @@ I believe in learning by building: turning ideas into practical projects, experi
 - **Programming:** Python
 - **Containers:** Docker
 - **Version control:** Git & GitHub
-- **Currently exploring:** DevOps, cloud computing and software engineering
+- **Areas of interest:** Web development, automation, cloud, DevOps and infrastructure
+
+## Selected Work
+
+### [Blend Digital](https://blenddigital.pro)
+Professional work with Blend Digital, contributing to digital experiences and web projects for the company.
+
+### Vila Parque
+A project included in my portfolio. More information will be shared as the work is ready to be presented.
+
+### Gestão Blend Digital
+**INTERNAL PROJECT · IN DEVELOPMENT · ADMIN ACCESS ONLY**
+
+An internal management platform for Blend Digital. Access is restricted to authorized administrators, so a public link is not available.
+
+> Internal systems and work-in-progress projects are presented with access limitations respected.
 
 ## Learning
 
 - Technology and IT courses — **Fundação Bradesco**
 - Microsoft and Azure learning paths
-- Continuous hands-on learning through personal and professional projects
-
-## Featured Projects
-
-My main completed projects are part of my work with **Blend Digital**:
-
-### [Blend Digital](https://blenddigital.pro)
-
-Official website for Blend Digital, presenting the company, its services and digital positioning.
-
-[Visit blenddigital.pro](https://blenddigital.pro)
-
-### [Gestão Blend Digital](https://gestao.blenddigital.pro)
-
-Management platform developed for Blend Digital to support its internal operations and workflows.
-
-[Visit gestao.blenddigital.pro](https://gestao.blenddigital.pro)
-
-> These are my two main completed projects at the moment. Other repositories remain available on my GitHub, but are not presented here as current featured work.
-
-[**Browse all repositories →**](https://github.com/viniciusgomesferreirasilva?tab=repositories)
+- Continuous hands-on learning through professional and personal projects
 
 ## Current Focus
 
-- Improving my Python skills
-- Maintaining and evolving practical software projects
-- Learning more about Docker and DevOps fundamentals
-- Exploring cloud technologies and software development
+- Strengthening my Python and software development fundamentals
+- Building and maintaining practical web projects
+- Learning more about Docker, DevOps and cloud infrastructure
+- Improving how I document, test and deliver my work
 
 ---
 
