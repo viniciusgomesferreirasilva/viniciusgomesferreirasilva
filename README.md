@@ -1,4 +1,4 @@
-<!-- VINÍCIUS GOMES | Dark terminal profile -->
+<!-- VINÍCIUS GOMES | Windows command prompt profile -->
 
 <div align="center">
 
@@ -6,30 +6,32 @@
 
 <br/>
 
-```diff
-+ ┌───────────────────────────────────────────────────────────┐
-+ │ VG://PROFILE_TERMINAL                         STATUS: ONLINE│
-+ │                                                           │
-+ │ $ whoami                                                   │
-+ │ vinicius-gomes                                             │
-+ │                                                           │
-+ │ $ hello                                                    │
-+ │ Hi, I'm Vinícius Gomes.                                    │
-+ │ Developer at Blend Digital | Brazil                        │
-+ │                                                           │
-+ │ $ cat mission.txt                                          │
-+ │ Building practical digital experiences.                   │
-+ │ Learning through real projects, collaboration and code.   │
-+ │                                                           │
-+ │ $ _                                                        │
-+ └───────────────────────────────────────────────────────────┘
+```text
+┌─ Administrator: Command Prompt ───────── C:\Windows\System32 ─┐
+│                                                                 │
+│  Microsoft Windows [Version 10.0]                               │
+│  (c) All rights reserved.                                       │
+│                                                                 │
+│  C:\Windows\System32> whoami                                  │
+│  vinicius-gomes                                                  │
+│                                                                 │
+│  C:\Windows\System32> echo Hello                               │
+│  Hi, I'm Vinícius Gomes.                                         │
+│  Developer at Blend Digital | Brazil                             │
+│                                                                 │
+│  C:\Windows\System32> type mission.txt                        │
+│  Building practical digital experiences.                         │
+│  Learning by doing. Improving with every project.                │
+│                                                                 │
+│  C:\Windows\System32> _                                       │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
 # VINÍCIUS GOMES
 
 ### Developer · Python · Docker
 
-**Building. Learning. Evolving.**
+**Building with purpose. Learning every day.**
 
 Brazil 🇧🇷 · Developer at **Blend Digital**
 
@@ -41,15 +43,17 @@ Brazil 🇧🇷 · Developer at **Blend Digital**
 
 ---
 
-## About Me
+## About
 
-I'm a technology student and developer at **Blend Digital**, interested in building useful digital products and understanding how software works behind the interface.
+I'm a technology student and developer at **Blend Digital**, where I contribute to digital projects while continuing to develop my skills in software and web development.
 
-My current experience includes contributing to web projects, working with Python and Docker, and exploring development workflows, infrastructure and cloud technologies.
+I enjoy understanding how things work behind the interface — from writing code to organizing projects and exploring the infrastructure that keeps applications running.
 
-I value clear communication, practical problem-solving and continuous learning. I don't claim to know everything — I focus on learning quickly, documenting what I build and improving through real challenges.
+My current toolkit includes **Python, Docker, Git and GitHub**. I'm also studying cloud technologies and DevOps concepts, and strengthening my foundations through hands-on projects.
 
-## What I'm Working With
+I believe good development comes from curiosity, consistency, collaboration and being honest about what you know — and what you're still learning.
+
+## Technologies & Interests
 
 <div align="center">
 
@@ -57,43 +61,40 @@ I value clear communication, practical problem-solving and continuous learning. 
 
 </div>
 
-- **Programming:** Python
-- **Containers:** Docker
-- **Version control:** Git & GitHub
-- **Areas of interest:** Web development, automation, cloud, DevOps and infrastructure
+- **Currently using:** Python, Docker, Git and GitHub
+- **Exploring:** Web development, automation, cloud, DevOps and infrastructure
+- **Approach:** Learn, build, test, improve and document
 
 ## Selected Work
 
 ### [Blend Digital](https://blenddigital.pro)
-Professional work with Blend Digital, contributing to digital experiences and web projects for the company.
+Professional experience as a developer, contributing to the company's digital projects and web experiences.
 
 ### Vila Parque
-A project included in my portfolio. More information will be shared as the work is ready to be presented.
+A project selected for my portfolio. More details will be added when the work is ready to be presented.
 
 ### Gestão Blend Digital
 **INTERNAL PROJECT · IN DEVELOPMENT · ADMIN ACCESS ONLY**
 
-An internal management platform for Blend Digital. Access is restricted to authorized administrators, so a public link is not available.
+An internal management platform being developed for Blend Digital. It is not a public product; access is restricted to authorized administrators.
 
-> Internal systems and work-in-progress projects are presented with access limitations respected.
+## Learning & Development
 
-## Learning
-
-- Technology and IT courses — **Fundação Bradesco**
-- Microsoft and Azure learning paths
-- Continuous hands-on learning through professional and personal projects
+- **Fundação Bradesco:** technology and IT courses
+- **Microsoft / Azure:** learning paths and cloud fundamentals
+- **Hands-on practice:** applying what I learn through professional and personal projects
 
 ## Current Focus
 
 - Strengthening my Python and software development fundamentals
-- Building and maintaining practical web projects
-- Learning more about Docker, DevOps and cloud infrastructure
-- Improving how I document, test and deliver my work
+- Improving my ability to build and maintain web projects
+- Learning more about Docker, cloud infrastructure and DevOps
+- Becoming better at problem-solving, documentation and collaboration
 
 ---
 
 <div align="center">
 
-*“Building my future, one line of code at a time.”*
+*Curiosity starts the process. Consistency moves it forward.*
 
 </div>
