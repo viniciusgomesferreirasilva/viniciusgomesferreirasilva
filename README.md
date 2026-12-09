@@ -1,26 +1,22 @@
 # Vinícius Gomes
 
-Estudante de tecnologia no Brasil, aprendendo desenvolvimento web e programação por meio de projetos práticos. Busco uma oportunidade de jovem aprendiz em tecnologia para aprender, colaborar e desenvolver boas bases.
+Estudante de tecnologia no Brasil, desenvolvendo conhecimentos em programação e web por meio de projetos práticos. Tenho interesse em uma oportunidade de jovem aprendiz na área de tecnologia.
 
-## Projetos
+## Projetos selecionados
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — site estático com conteúdo de apresentação, navegação, busca e favoritos.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — site institucional com páginas estáticas, interações em JavaScript e verificações automatizadas.
-- [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-) — aplicação web com React, TypeScript e rotas.
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — site estático com busca, filtros e favoritos de plantas em JavaScript.
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — site institucional com páginas estáticas e interações; contém verificações automatizadas. Consulte o README para comandos e limites dos testes.
+- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — aplicação web experimental com React, TypeScript e integração com Google Gemini.
+- [Exercício de lista de tarefas](https://github.com/viniciusgomesferreirasilva) — exercício está nos arquivos locais e ainda não foi publicado. Não conte como projeto público até publicá-lo e completar os desafios.
 
-## O que estou estudando
+## Tecnologias presentes nos repositórios
 
-HTML, CSS, JavaScript, React, TypeScript, Git e GitHub. Estou fortalecendo minhas bases e aprendendo a explicar cada parte dos projetos que apresento.
+HTML, CSS, JavaScript, React e TypeScript. A presença de uma tecnologia em um repositório não significa domínio profissional; estou estudando e praticando essas ferramentas.
 
-## Como uso ferramentas de IA
+## Transparência
 
-Posso usar ferramentas de IA como apoio para ideias, explicações ou rascunhos. Reviso e adapto sugestões e procuro deixar claro, em cada projeto, onde houve assistência. Só apresento como meu aquilo que consigo explicar e demonstrar.
+Os projetos variam em origem, participação e estado. Leio e reviso o código antes de apresentá-lo e descrevo cada contribuição de acordo com o que realmente fiz. Se usei assistência de IA, registro o tipo de ajuda e o que modifiquei. Só afirmo autoria sobre partes que consigo explicar.
 
 ## Contato
 
-Use o formulário ou os dados de contato disponíveis no meu perfil do GitHub.
-
-## Materiais de preparação
-
-- [Portfólio local](https://github.com/viniciusgomesferreirasilva/meu-portfolio) — página do portfólio hospedada no GitHub Pages quando publicada.
-- [Plano de 30 dias e exercício de lista de tarefas](https://github.com/viniciusgomesferreirasilva) — materiais de estudo disponíveis no computador usado para prepará-los; publique-os no repositório depois de revisar, completar e conseguir explicar o conteúdo.
+Entre em contato pelo perfil do GitHub.
