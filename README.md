@@ -1,22 +1,22 @@
 # Vinícius Gomes
 
-Estudante de tecnologia no Brasil, desenvolvendo conhecimentos em programação e web por meio de projetos práticos. Tenho interesse em uma oportunidade de jovem aprendiz na área de tecnologia.
+Technology student in Brazil, building programming and web development skills through practical projects. Seeking an entry-level technology apprenticeship.
 
-## Projetos selecionados
+## Selected projects
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — site estático com busca, filtros e favoritos de plantas em JavaScript.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — site institucional com páginas estáticas e interações; contém verificações automatizadas. Consulte o README para comandos e limites dos testes.
-- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — aplicação web experimental com React, TypeScript e integração com Google Gemini.
-- [Exercício guiado de lista de tarefas](https://github.com/viniciusgomesferreirasilva/meu-portfolio/tree/main/exercicios/lista-de-tarefas) — material inicial preparado com assistência de IA; complete os desafios antes de usá-lo como exemplo do que sabe fazer.
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — presentation site with JavaScript search, filters, and saved plant favorites.
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — institutional website with static pages, JavaScript interactions, and documented automated checks.
+- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental web app using React, TypeScript, and Google Gemini.
+- [Guided task-list exercise](https://github.com/viniciusgomesferreirasilva/meu-portfolio/tree/main/exercicios/lista-de-tarefas) — AI-assisted starter material; complete and review the challenges before using it as evidence of your skills.
 
-## Tecnologias presentes nos repositórios
+## Technologies found in these repositories
 
-HTML, CSS, JavaScript, React e TypeScript. A presença de uma tecnologia em um repositório não significa domínio profissional; estou estudando e praticando essas ferramentas.
+HTML, CSS, JavaScript, React, and TypeScript. These tools appear in my repositories; this list does not claim professional proficiency.
 
-## Transparência
+## Transparency
 
-Os projetos variam em origem, participação e estado. Leio e reviso o código antes de apresentá-lo e descrevo cada contribuição de acordo com o que realmente fiz. Se usei assistência de IA, registro o tipo de ajuda e o que modifiquei. Só afirmo autoria sobre partes que consigo explicar.
+These projects have different origins, contributions, and levels of completion. I describe my own work accurately and identify AI assistance when it was used. I claim authorship only for code I can explain and demonstrate.
 
-## Contato
+## Contact
 
-Entre em contato pelo perfil do GitHub.
+Use the contact options shown on my GitHub profile.
