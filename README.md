@@ -7,7 +7,7 @@ Estudante de tecnologia no Brasil, desenvolvendo conhecimentos em programação 
 - [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — site estático com busca, filtros e favoritos de plantas em JavaScript.
 - [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — site institucional com páginas estáticas e interações; contém verificações automatizadas. Consulte o README para comandos e limites dos testes.
 - [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — aplicação web experimental com React, TypeScript e integração com Google Gemini.
-- [Exercício de lista de tarefas](https://github.com/viniciusgomesferreirasilva) — exercício está nos arquivos locais e ainda não foi publicado. Não conte como projeto público até publicá-lo e completar os desafios.
+- [Exercício guiado de lista de tarefas](https://github.com/viniciusgomesferreirasilva/meu-portfolio/tree/main/exercicios/lista-de-tarefas) — material inicial preparado com assistência de IA; complete os desafios antes de usá-lo como exemplo do que sabe fazer.
 
 ## Tecnologias presentes nos repositórios
 
