@@ -19,3 +19,8 @@ Posso usar ferramentas de IA como apoio para ideias, explicações ou rascunhos.
 ## Contato
 
 Use o formulário ou os dados de contato disponíveis no meu perfil do GitHub.
+
+## Materiais de preparação
+
+- [Portfólio local](https://github.com/viniciusgomesferreirasilva/meu-portfolio) — página do portfólio hospedada no GitHub Pages quando publicada.
+- [Plano de 30 dias e exercício de lista de tarefas](https://github.com/viniciusgomesferreirasilva) — materiais de estudo disponíveis no computador usado para prepará-los; publique-os no repositório depois de revisar, completar e conseguir explicar o conteúdo.
