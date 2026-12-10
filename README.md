@@ -1,22 +1,69 @@
 # Vinícius Gomes
 
-Technology student in Brazil, building programming and web development skills through practical projects. Seeking an entry-level technology apprenticeship.
+> Estudante de tecnologia no Brasil · Desenvolvimento web e programação · Em busca de oportunidade como Jovem Aprendiz em Tecnologia
 
-## Selected projects
+```text
+C:\\VINICIUS\\PROFILE> whoami
+Vinícius Gomes
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — presentation site with JavaScript search, filters, and saved plant favorites.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — institutional website with static pages, JavaScript interactions, and documented automated checks.
-- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental web app using React, TypeScript, and Google Gemini.
-- [Guided task-list exercise](https://github.com/viniciusgomesferreirasilva/meu-portfolio/tree/main/exercicios/lista-de-tarefas) — AI-assisted starter material; complete and review the challenges before using it as evidence of your skills.
+C:\\VINICIUS\\PROFILE> focus
+Construir, testar, documentar e evoluir projetos reais.
 
-## Technologies found in these repositories
+C:\\VINICIUS\\PROFILE> status
+Em aprendizado contínuo | Aberto a oportunidades de entrada em tecnologia
+```
 
-HTML, CSS, JavaScript, React, and TypeScript. These tools appear in my repositories; this list does not claim professional proficiency.
+## Sobre mim
 
-## Transparency
+Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos. Tenho contato com desenvolvimento web, Python e Docker, e venho estudando fundamentos de cloud e Microsoft Azure.
 
-These projects have different origins, contributions, and levels of completion. I describe my own work accurately and identify AI assistance when it was used. I claim authorship only for code I can explain and demonstrate.
+Também participo do desenvolvimento de projetos web na Blend Digital. Meu foco neste momento é fortalecer fundamentos, escrever código que eu consiga explicar e melhorar a qualidade e a documentação do que construo.
 
-## Contact
+## Conhecimentos e estudos
 
-Use the contact options shown on my GitHub profile.
+| Área | Contato atual |
+| --- | --- |
+| Programação | Python, JavaScript e TypeScript |
+| Desenvolvimento web | HTML, CSS, React e interfaces responsivas |
+| Ferramentas | Git, GitHub e Docker |
+| Cloud | Estudos introdutórios de Microsoft Azure |
+| Formação complementar | Cursos livres da Fundação Bradesco |
+
+As tecnologias acima representam ferramentas com as quais já tive contato em estudos ou projetos; não são uma declaração de domínio avançado ou certificação profissional.
+
+## Projetos em destaque
+
+### [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas)
+Site institucional multipágina. O repositório inclui geração de páginas estáticas, verificações de conteúdo e configuração, além de testes de navegador documentados.
+
+### [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque)
+Projeto web com interface em HTML, CSS e JavaScript. Inclui busca, filtros e lógica de favoritos; vale conferir o código e o README para entender a implementação.
+
+### [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA)
+Aplicação experimental com React, TypeScript e integração com Google Gemini. Projeto em desenvolvimento; consulte o README para requisitos e limitações.
+
+### [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-)
+Repositório de aplicação web relacionado à Blend Digital, com React, TypeScript e Vite. Minhas contribuições devem ser avaliadas pelo histórico e pelos arquivos do projeto.
+
+## Como trabalho
+
+- Procuro entender o problema antes de escolher uma solução.
+- Documento requisitos, instruções de execução e limitações conhecidas.
+- Testo o que consigo validar e deixo claro o que ainda não foi testado.
+- Diferencio estudo, experimentos e projetos com aplicação prática.
+- Não atribuo a mim código ou resultados que não consigo explicar.
+
+## Próximos passos
+
+- Aprofundar Python, JavaScript e TypeScript.
+- Praticar testes automatizados e revisão de código.
+- Continuar os estudos de Azure e fundamentos de infraestrutura.
+- Melhorar a documentação e a qualidade dos projetos existentes.
+
+## Contato
+
+- [GitHub](https://github.com/viniciusgomesferreirasilva)
+
+---
+
+<sub>Perfil em evolução. Atualizado em dezembro de 2026.</sub>
