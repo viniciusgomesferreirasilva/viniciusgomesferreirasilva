@@ -42,7 +42,7 @@ My experience with each technology varies. The icons indicate tools I've studied
 ## Selected projects
 
 ### [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA)
-An experimental résumé-building application using React, TypeScript, and Google Gemini. The project is evolving, with attention to responsible handling of candidate information.
+An experimental résumé-building application using React, TypeScript, and Google Gemini. The project is evolving; review its limitations before using it with real candidate information.
 
 ### [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas)
 An institutional website project with multiple pages, JavaScript interactions, and documented quality checks.
@@ -52,6 +52,10 @@ A web project featuring search, filters, and saved favorites, built with core fr
 
 ### [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-)
 A web application repository related to my work with Blend Digital. My contributions are best understood through the repository history and the specific files I've worked on.
+
+## Portfolio
+
+- [Open my portfolio repository](https://github.com/viniciusgomesferreirasilva/meu-portfolio)
 
 ## What I'm working on
 
