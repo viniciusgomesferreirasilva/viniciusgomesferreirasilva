@@ -1,69 +1,73 @@
 # Vinícius Gomes
 
-> Estudante de tecnologia no Brasil · Desenvolvimento web e programação · Em busca de oportunidade como Jovem Aprendiz em Tecnologia
+> Technology student in Brazil · Web development and programming · Interested in entry-level technology opportunities
 
 ```text
 C:\\VINICIUS\\PROFILE> whoami
 Vinícius Gomes
 
 C:\\VINICIUS\\PROFILE> focus
-Construir, testar, documentar e evoluir projetos reais.
+Build, test, document, and continuously improve practical projects.
 
 C:\\VINICIUS\\PROFILE> status
-Em aprendizado contínuo | Aberto a oportunidades de entrada em tecnologia
+Learning in progress | Open to entry-level technology opportunities
 ```
 
-## Sobre mim
+## About me
 
-Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos. Tenho contato com desenvolvimento web, Python e Docker, e venho estudando fundamentos de cloud e Microsoft Azure.
+I'm building my path in technology through independent study and hands-on projects. I've worked with web development and Python, use Docker in practical environments, and am studying cloud fundamentals and Microsoft Azure.
 
-Também participo do desenvolvimento de projetos web na Blend Digital. Meu foco neste momento é fortalecer fundamentos, escrever código que eu consiga explicar e melhorar a qualidade e a documentação do que construo.
+I also contribute to web development projects at Blend Digital. My current focus is strengthening my fundamentals, understanding the code I work with, and improving the quality and documentation of my projects.
 
-## Conhecimentos e estudos
+## Technologies & tools
 
-| Área | Contato atual |
-| --- | --- |
-| Programação | Python, JavaScript e TypeScript |
-| Desenvolvimento web | HTML, CSS, React e interfaces responsivas |
-| Ferramentas | Git, GitHub e Docker |
-| Cloud | Estudos introdutórios de Microsoft Azure |
-| Formação complementar | Cursos livres da Fundação Bradesco |
+These are technologies and tools I've studied or used in exercises and projects. The icons are a visual index of that experience, not a claim of advanced proficiency.
 
-As tecnologias acima representam ferramentas com as quais já tive contato em estudos ou projetos; não são uma declaração de domínio avançado ou certificação profissional.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,git,github,docker,azure" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Git, GitHub, Docker and Microsoft Azure" />
+</p>
 
-## Projetos em destaque
+- **Programming:** Python, JavaScript, and TypeScript
+- **Web development:** HTML, CSS, React, and responsive interfaces
+- **Tools:** Git, GitHub, and Docker
+- **Cloud:** Introductory studies in Microsoft Azure
+- **Additional learning:** Courses from Fundação Bradesco
+
+These represent tools I've had contact with through learning and projects. They are not a claim of advanced expertise or professional certification.
+
+## Featured projects
 
 ### [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas)
-Site institucional multipágina. O repositório inclui geração de páginas estáticas, verificações de conteúdo e configuração, além de testes de navegador documentados.
+A multi-page institutional website. The repository includes static page generation, content and configuration checks, and documented browser-testing options.
 
 ### [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque)
-Projeto web com interface em HTML, CSS e JavaScript. Inclui busca, filtros e lógica de favoritos; vale conferir o código e o README para entender a implementação.
+A web project built with HTML, CSS, and JavaScript. It includes search, filters, and favorites functionality.
 
 ### [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA)
-Aplicação experimental com React, TypeScript e integração com Google Gemini. Projeto em desenvolvimento; consulte o README para requisitos e limitações.
+An experimental application built with React and TypeScript, integrating Google Gemini. The project is under development; see its README for setup instructions and limitations.
 
 ### [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-)
-Repositório de aplicação web relacionado à Blend Digital, com React, TypeScript e Vite. Minhas contribuições devem ser avaliadas pelo histórico e pelos arquivos do projeto.
+A web application repository related to Blend Digital, using React, TypeScript, and Vite. My contributions should be understood through the repository history and the specific files I've worked on.
 
-## Como trabalho
+## How I work
 
-- Procuro entender o problema antes de escolher uma solução.
-- Documento requisitos, instruções de execução e limitações conhecidas.
-- Testo o que consigo validar e deixo claro o que ainda não foi testado.
-- Diferencio estudo, experimentos e projetos com aplicação prática.
-- Não atribuo a mim código ou resultados que não consigo explicar.
+- I try to understand the problem before choosing a solution.
+- I document setup instructions, requirements, and known limitations.
+- I test what I can validate and make untested areas clear.
+- I distinguish learning exercises, experiments, and practical projects.
+- I only claim work I can explain and demonstrate.
 
-## Próximos passos
+## Current learning goals
 
-- Aprofundar Python, JavaScript e TypeScript.
-- Praticar testes automatizados e revisão de código.
-- Continuar os estudos de Azure e fundamentos de infraestrutura.
-- Melhorar a documentação e a qualidade dos projetos existentes.
+- Deepen my knowledge of Python, JavaScript, and TypeScript.
+- Practice automated testing and code review.
+- Continue studying Azure and infrastructure fundamentals.
+- Improve the documentation and quality of existing projects.
 
-## Contato
+## Contact
 
 - [GitHub](https://github.com/viniciusgomesferreirasilva)
 
 ---
 
-<sub>Perfil em evolução. Atualizado em dezembro de 2026.</sub>
+<sub>Profile under continuous development · Updated December 2026</sub>
